@@ -1,0 +1,18 @@
+<!-- SCRAM path fragments below assume this package lives at
+     src/Analysis/RootAnalysis within a CMSSW area -- rename
+     "RootAnalysis" to match wherever this actually ends up. -->
+<use name="root"/>
+<use name="rootmath"/>
+<use name="rootgraphics"/>
+<use name="rootphysics"/>
+
+<include_path path="include"/>
+<include_path path="external"/>
+<flags CXXFLAGS="-Isrc/Analysis/RootAnalysis/include -Isrc/Analysis/RootAnalysis/external -DSTANDALONE"/>
+<flags ADD_SUBDIR="1"/>
+
+<export>
+  <lib name="1"/>
+  <include_path path="include"/>
+  <include_path path="external"/>
+</export>
