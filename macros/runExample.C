@@ -18,6 +18,8 @@ R__ADD_INCLUDE_PATH(include)
 R__ADD_INCLUDE_PATH(external)
 R__ADD_INCLUDE_PATH(src)
 // clang-format on
+// CMake sets ANALYSIS_DIR to the repo root; interpreted runs from there
+#define ANALYSIS_DIR "."
 #include "ExampleHists.cxx"
 #include "RunExample.cxx"
 #endif

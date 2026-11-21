@@ -74,4 +74,5 @@ comments), chained into one `TChain` (`nsbsw/io/Chain.h`) and read with
 
 `ANALYSIS_DIR` (compile definition, CMake builds) is the repo root, for
 reading tracked inputs (e.g. `Form("%s/data/foo.json", ANALYSIS_DIR)`)
-regardless of the working directory.
+regardless of the working directory. Interpreted macros define it as `"."`
+(they run from the repo root).
